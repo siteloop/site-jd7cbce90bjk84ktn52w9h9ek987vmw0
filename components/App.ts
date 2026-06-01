@@ -1,20 +1,32 @@
+import { renderHeader } from "./Header";
+import { renderHero } from "./Hero";
+import { renderGallery } from "./Gallery";
+import { renderAbout } from "./About";
+import { renderContact } from "./Contact";
+import { renderFooter } from "./Footer";
+
+type NavItem = { label: string; href: string };
+
 type Content = {
   brand: string;
-  tagline: string;
+  nav: NavItem[];
+  hero: Parameters<typeof renderHero>[0];
+  gallery: Parameters<typeof renderGallery>[0];
+  about: Parameters<typeof renderAbout>[0];
+  contact: Parameters<typeof renderContact>[0];
+  footer: { note: string };
   [key: string]: unknown;
 };
 
 export function renderApp(root: HTMLElement, content: Content): void {
   root.innerHTML = `
-    <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">${escape(content.brand)}</h1>
-    <p class="mt-4 text-neutral-600">${escape(content.tagline)}</p>
+    ${renderHeader(content.brand, content.nav)}
+    <main>
+      ${renderHero(content.hero)}
+      ${renderGallery(content.gallery)}
+      ${renderAbout(content.about)}
+      ${renderContact(content.contact)}
+    </main>
+    ${renderFooter(content.brand, content.footer.note)}
   `;
-}
-
-function escape(s: string): string {
-  return s
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;");
 }
