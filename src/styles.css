@@ -1,30 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  --color-brand: oklch(0.7 0.2 330);
+  --color-brand: oklch(0.55 0.12 70);
 }
 
 @theme {
   --font-display: "Georgia", "Times New Roman", serif;
 }
 
-/* Soft rainbow wash for the page background */
+/* Aged parchment wash for the page background */
 body {
+  background-color: oklch(0.92 0.03 85);
   background-image:
-    radial-gradient(60rem 40rem at 10% -10%, oklch(0.95 0.06 330 / 0.7), transparent 60%),
-    radial-gradient(50rem 40rem at 90% 0%, oklch(0.95 0.07 220 / 0.7), transparent 55%),
-    radial-gradient(50rem 50rem at 50% 110%, oklch(0.95 0.07 150 / 0.6), transparent 55%);
+    radial-gradient(50rem 40rem at 15% -10%, oklch(0.85 0.05 75 / 0.6), transparent 60%),
+    radial-gradient(45rem 40rem at 90% 5%, oklch(0.82 0.04 60 / 0.5), transparent 55%),
+    radial-gradient(50rem 50rem at 50% 115%, oklch(0.80 0.05 50 / 0.45), transparent 55%);
   background-attachment: fixed;
 }
 
-.text-rainbow {
+/* Gilded heading treatment, like gold leaf on a manuscript */
+.text-gilded {
   background-image: linear-gradient(
     100deg,
-    oklch(0.7 0.2 20),
-    oklch(0.78 0.18 80),
-    oklch(0.75 0.18 150),
-    oklch(0.72 0.18 230),
-    oklch(0.7 0.2 330)
+    oklch(0.55 0.12 70),
+    oklch(0.72 0.15 85),
+    oklch(0.6 0.13 65),
+    oklch(0.78 0.14 90)
   );
   -webkit-background-clip: text;
   background-clip: text;

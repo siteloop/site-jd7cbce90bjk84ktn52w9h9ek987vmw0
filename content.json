@@ -7,36 +7,36 @@
   ],
   "hero": {
     "eyebrow": "Bird Photography",
-    "title": "Chasing feathers, light, and a little bit of magic.",
-    "subtitle": "Wild birds captured in colour by Rhys — a portfolio of rainbows, wings, and the occasional unicorn-bright sunrise.",
-    "cta": { "label": "See the gallery", "href": "#gallery" }
+    "title": "Chasing feathers, light, and the wild ways of winged things.",
+    "subtitle": "Wild birds captured by Rhys — a portfolio gathered like illuminations in an old manuscript, each frame caught at first light over field and forest.",
+    "cta": { "label": "Enter the gallery", "href": "#gallery" }
   },
   "gallery": {
-    "heading": "Gallery",
-    "subheading": "A rotating flock of recent favourites. (Placeholder images for now.)",
+    "heading": "The Gallery",
+    "subheading": "A bestiary of recent favourites, set in stone and gold. (Placeholder images for now.)",
     "items": [
-      { "title": "Rainbow Lorikeet", "caption": "Backlit at golden hour", "hue": "from-rose-300 via-amber-200 to-emerald-300" },
-      { "title": "Kingfisher Dive", "caption": "A flash of electric blue", "hue": "from-sky-300 via-indigo-300 to-fuchsia-300" },
-      { "title": "Resting Robin", "caption": "Frost on the hedgerow", "hue": "from-orange-200 via-rose-200 to-violet-300" },
-      { "title": "Heron at Dawn", "caption": "Stillness over the water", "hue": "from-amber-200 via-pink-300 to-sky-300" },
-      { "title": "Goldfinch Flock", "caption": "A scatter of confetti", "hue": "from-yellow-200 via-lime-300 to-cyan-300" },
-      { "title": "Owl in Twilight", "caption": "Silent wings at dusk", "hue": "from-violet-300 via-fuchsia-300 to-rose-300" }
+      { "title": "Rainbow Lorikeet", "caption": "Backlit at golden hour", "hue": "from-amber-700 via-amber-500 to-yellow-700" },
+      { "title": "Kingfisher Dive", "caption": "A flash of heraldic blue", "hue": "from-slate-700 via-blue-900 to-slate-800" },
+      { "title": "Resting Robin", "caption": "Frost upon the hedgerow", "hue": "from-stone-600 via-red-900 to-stone-700" },
+      { "title": "Heron at Dawn", "caption": "Stillness over the moat", "hue": "from-slate-600 via-stone-700 to-slate-800" },
+      { "title": "Goldfinch Flock", "caption": "A scattering of coin", "hue": "from-yellow-700 via-amber-600 to-amber-800" },
+      { "title": "Owl in Twilight", "caption": "Silent wings at dusk", "hue": "from-stone-800 via-slate-800 to-stone-900" }
     ]
   },
   "about": {
     "heading": "About Rhys",
     "body": [
-      "I'm Rhys, a bird photographer with a soft spot for impossible colour. I spend my early mornings in hides and hedgerows, waiting for the moment light turns an ordinary feather into something out of a fairytale.",
-      "This portfolio is a celebration of that magic — wild birds, bold rainbows, and a whimsical streak that refuses to take itself too seriously. (Placeholder bio for now; the real story is coming soon.)"
+      "I am Rhys, a bird photographer with a chronicler's eye for light. I spend my early mornings in hides and hedgerows, waiting for the moment the sun gilds an ordinary feather like leaf laid upon a manuscript page.",
+      "This portfolio is kept in the old manner — wild birds rendered with patience, set against parchment and stone, and recorded as faithfully as any scribe might. (Placeholder bio for now; the real story is coming soon.)"
     ]
   },
   "contact": {
-    "heading": "Let's talk birds",
-    "body": "Prints, commissions, or just a chat about the best spots for a sunrise shoot — say hello.",
+    "heading": "Send word",
+    "body": "Prints, commissions, or a quiet word about the finest spots for a dawn vigil — send word and I shall answer.",
     "email": "hello@example.com",
     "emailLabel": "hello@example.com"
   },
   "footer": {
-    "note": "Made with rainbows, unicorns, and a long lens."
+    "note": "Wrought by candlelight, patience, and a long lens."
   }
 }
